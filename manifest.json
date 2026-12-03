@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Quiz Solver",
+  "version": "1.0",
+  "description": "Autonomously reads, solves, and submits web quizzes.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
